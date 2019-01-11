@@ -1,6 +1,8 @@
 Action points:
 * @Bogna - Założenie issue w GitHubie na dokumentację ścieżki
 * @Igor - Wdrożenie Sylwestra i Nikodema
+
+Done:
 * ✅ @Igor - sprawdzenie, czy można w GitHubie ustalić Due Date
 * ✅ @Kuba - clean-up JIRY dla BIT
 * ✅ @Igor - Przypomnienie na Slacku o boardzie
