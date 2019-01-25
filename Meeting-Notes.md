@@ -1,4 +1,7 @@
 Action points:
+* @Igor - Usunąć przypomnienie
+* @Damian - Zbudować definicję MOP-u
+* @Wszyscy - Bookujemy czas na pracę nad BIT
 * ✅ @Bogna - Założenie issue w GitHubie na dokumentację ścieżki
 * ✅ @Igor - Wdrożenie Sylwestra i Nikodema
 
