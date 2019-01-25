@@ -1,5 +1,5 @@
 Action points:
-* @Bogna - Założenie issue w GitHubie na dokumentację ścieżki
+* ✅ @Bogna - Założenie issue w GitHubie na dokumentację ścieżki
 * ✅ @Igor - Wdrożenie Sylwestra i Nikodema
 
 Done:
